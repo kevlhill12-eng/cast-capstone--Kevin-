@@ -1,0 +1,37 @@
+MISSION REPORT
+Report Generated: 2026-06-06/25/26 17:22:36
+
+Data Loading:
+Total Rows Loaded: 792
+
+Mission Summary:
+Unique Laps: 3
+Unique Waypoints: 11
+Total Sensor Readings: 792
+Unique Sensor Types: 8
+
+Fault Log:
+[2026-06-29 09:00:22] proximity_cm status: FAULT_LOW (Value: 8.27)
+[2026-06-29 09:04:46] proximity_cm status: FAULT_LOW (Value: 8.04)
+[2026-06-29 09:05:14] temp_motor_FL status: FAULT_HIGH (Value: 69.62)
+[2026-06-29 09:05:14] temp_motor_RR status: FAULT_HIGH (Value: 69.66)
+[2026-06-29 09:05:19] temp_motor_RL status: FAULT_HIGH (Value: 67.36)
+[2026-06-29 09:05:19] temp_motor_RR status: FAULT_HIGH (Value: 66.51)
+[2026-06-29 09:05:25] temp_motor_FL status: FAULT_HIGH (Value: 67.98)
+[2026-06-29 09:05:25] temp_motor_RL status: FAULT_HIGH (Value: 68.55)
+[2026-06-29 09:05:25] temp_motor_RR status: FAULT_HIGH (Value: 69.72)
+[2026-06-29 09:06:29] proximity_cm status: FAULT_LOW (Value: 8.76)
+[2026-06-29 09:07:00] proximity_cm status: FAULT_LOW (Value: 8.43)
+[2026-06-29 09:07:50] proximity_cm status: FAULT_LOW (Value: 8.95)
+[2026-06-29 09:08:46] proximity_cm status: FAULT_LOW (Value: 9.41)
+Total Faults Found: 13
+
+Per-Sensor Averages:
+proximity_cm: 120.49
+battery_pct: 69.7
+temp_motor_RR: 43.9
+temp_motor_FR: 43.76
+temp_motor_FL: 43.27
+temp_motor_RL: 42.39
+temp_body: 33.29
+velocity_ms: 1.1
